@@ -18,13 +18,18 @@ In the spring of 2026, Alexander Popov discovered and fixed an interesting Linux
 
 <br/>
 
-# Опасное устройство: эксплуатация уязвимости CVE-2026-31695 в ядре Linux с помощью struct device
+# [Опасное устройство: эксплуатация уязвимости CVE-2026-31695 в ядре Linux с помощью struct device][79]
 
 __Conference:__ ZeroNights 2026
 
 __Date:__ 30.09.2026
 
-[__Slides__][74]
+[__Slides__][74] &nbsp; &nbsp; [__Video__][80]
+
+<div style="position:relative;padding-top:56.25%;">
+  <iframe src="https://www.youtube.com/embed/pXky3Bo62bI" frameborder="0" allowfullscreen
+    style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe>
+</div><br />
 
 __Description__
 
@@ -661,3 +666,6 @@ __Description__
 [76]: https://web.archive.org/web/20260613122925/https://osday.ru/popov.html
 [77]: /img/Alexander_Popov-kernel_hack_drill-OSDay.pdf
 [78]: https://www.youtube.com/watch?v=o8mKxRBpKbc
+
+[79]: https://zeronights.ru/materials2026
+[80]: https://www.youtube.com/watch?v=pXky3Bo62bI
