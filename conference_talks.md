@@ -658,6 +658,6 @@ __Description__
 
 [75]: /img/Alexander_Popov-Dangerous_Device.pdf
 
-[76]: https://0x1.tv/20260604I
+[76]: https://web.archive.org/web/20260613122925/https://osday.ru/popov.html
 [77]: /img/Alexander_Popov-kernel_hack_drill-OSDay.pdf
 [78]: https://www.youtube.com/watch?v=o8mKxRBpKbc
