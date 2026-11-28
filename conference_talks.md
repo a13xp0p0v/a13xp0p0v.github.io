@@ -32,6 +32,25 @@ __Description__
 
 <br/>
 
+# [Экспериментируем с уязвимостями и средствами защиты ядра Linux с помощью kernel-hack-drill][76]
+
+__Conference:__ OS Day 2026
+
+__Date:__ 04.06.2026
+
+[__Slides__][77] &nbsp; &nbsp; [__Video__][78]
+
+<div style="position:relative;padding-top:56.25%;">
+  <iframe src="https://www.youtube.com/embed/o8mKxRBpKbc" frameborder="0" allowfullscreen
+    style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe>
+</div><br />
+
+__Description__
+
+В этом выступлении Александр Попов расскажет о своем открытом проекте kernel-hack-drill, который предоставляет экспериментальный полигон для эксплуатации уязвимостей в ядре Linux: <https://github.com/a13xp0p0v/kernel-hack-drill>. Набор инструментов kernel-hack-drill позволяет исследователям безопасности экспериментировать с различными ошибками повреждения памяти в ядре Linux, разрабатывать методы их эксплуатации и изучать работу средств самозащиты ядра.
+
+<br/>
+
 # [Kernel-Hack-Drill Masterclass][70]
 
 __Conference:__ Positive Hack Talks Kuala Lumpur
@@ -638,3 +657,7 @@ __Description__
 [74]: /img/Alexander_Popov-Dangerous_Device-RU.pdf
 
 [75]: /img/Alexander_Popov-Dangerous_Device.pdf
+
+[76]: https://0x1.tv/20260604I
+[77]: /img/Alexander_Popov-kernel_hack_drill-OSDay.pdf
+[78]: https://www.youtube.com/watch?v=o8mKxRBpKbc
