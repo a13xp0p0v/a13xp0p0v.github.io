@@ -18,7 +18,7 @@ In the spring of 2026, Alexander Popov discovered and fixed an interesting Linux
 
 <br/>
 
-# Опасное устройство: эксплуатация уязвимости CVE-2026−31 695 в ядре Linux с помощью struct device
+# Опасное устройство: эксплуатация уязвимости CVE-2026-31695 в ядре Linux с помощью struct device
 
 __Conference:__ ZeroNights 2026
 
